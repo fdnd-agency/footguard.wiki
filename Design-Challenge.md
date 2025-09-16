@@ -4,7 +4,7 @@ Elke 20 seconden ergens in de wereld verliest iemand een been als gevolg van de 
 
 De missie van de International Working Group on the Diabetic Foot (IWGDF) is het opstellen van evidence-based richtlijnen om zorgverleners over de hele wereld te informeren over strategieën voor de preventie en behandeling van diabetische voetziekte. De IWGDF heeft dus tot doel de hoge patiënten- en maatschappelijke last van diabetische voetziekte te verminderen.
 
-Design challenge: ontwerp en bouw een web applicatie die het IWGDF helpt bij het opstellen van de evidence-based richtlijnen.
+**Design challenge: ontwerp en bouw een web applicatie die het IWGDF helpt bij het opstellen van de evidence-based richtlijnen.**
 
 ## Resources
 [Design](...)  
