@@ -13,7 +13,7 @@ De missie van de International Working Group on the Diabetic Foot (IWGDF) is het
 [Website IWGDF](https://iwgdfguidelines.org/) 
 
 Het nieuwe logo:
-<img width="2000" height="577" alt="IWGDF2025_logo-hr" src="https://github.com/user-attachments/assets/5dd5bc42-fa0c-4f60-b337-22db314e0cf4" />
+<img width="200" height="58" alt="IWGDF2025_logo-hr" src="https://github.com/user-attachments/assets/5dd5bc42-fa0c-4f60-b337-22db314e0cf4" />
 
 ### Content
 Work in progress
