@@ -1,5 +1,5 @@
 # FootGuard
-IWGDF Guidlines
+Opdrachtgever: [IWGDF Guidlines](https://iwgdfguidelines.org/)
 
 Elke 20 seconden ergens in de wereld verliest iemand een been als gevolg van de complicaties van diabetes. Op dit moment lijden miljoenen mensen met diabetes aan slecht genezende voetulcera. Deze mensen kunnen worden geholpen wanneer een multidisciplinair voetteam gemeenschappelijke doelen deelt en evidence-based zorg volgt. 
 
@@ -8,8 +8,15 @@ De missie van de International Working Group on the Diabetic Foot (IWGDF) is het
 **Design challenge: ontwerp en bouw een web applicatie die het IWGDF helpt bij het opstellen van de evidence-based richtlijnen.**
 
 ## Resources
-[Design](...)  
-[Content](...)
+
+### Design
+[Website IWGDF](https://iwgdfguidelines.org/) 
+
+Het nieuwe logo:
+<img width="2000" height="577" alt="IWGDF2025_logo-hr" src="https://github.com/user-attachments/assets/5dd5bc42-fa0c-4f60-b337-22db314e0cf4" />
+
+### Content
+Work in progress
 
 ## Studentenwerk
 
