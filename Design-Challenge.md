@@ -1,4 +1,5 @@
-# IWGDF Guidlines
+# FootGuard
+IWGDF Guidlines
 
 Elke 20 seconden ergens in de wereld verliest iemand een been als gevolg van de complicaties van diabetes. Op dit moment lijden miljoenen mensen met diabetes aan slecht genezende voetulcera. Deze mensen kunnen worden geholpen wanneer een multidisciplinair voetteam gemeenschappelijke doelen deelt en evidence-based zorg volgt. 
 
