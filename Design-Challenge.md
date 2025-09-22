@@ -22,11 +22,12 @@ Work in progress
 
 **Sprint 14: Lose Your Head**  
 
-|  |  |  | 
-| :--------------- | :--------------- | :--------------- |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
-| ... |	[repository](...)  |	[live site](...) |
+* Süleyman
+* Kim
+* Ravi
+
+[repository](https://github.com/fdnd-agency/footguard)   
+[live site](...) 
 
  
 
