@@ -3,10 +3,8 @@ Gekozen format:https://retromat.org/en/?id=114-137-55-125-104
 ---
 
 # 📝 Retrospective Suleyman
-*(Suleyman kan hier zijn eigen antwoorden invullen)*
 
 ## 🍊 Give me a face (#114)
-**Hoe ik me voel:**  
 
 ---
 
