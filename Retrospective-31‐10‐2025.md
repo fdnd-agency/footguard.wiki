@@ -1,14 +1,98 @@
 Gekozen format:https://retromat.org/en/?id=114-137-55-125-104
 
-## Give me a face (#114)
+---
 
-<img width="150" height="120" alt="Screenshot 2025-10-31 at 10 00 06" src="https://github.com/user-attachments/assets/ad7bb9ec-e50e-476c-9cc9-db84ca5c3b5d" />
+# 📝 Retrospective Suleyman
+*(Suleyman kan hier zijn eigen antwoorden invullen)*
 
-Ik voel me normaal
+## 🍊 Give me a face (#114)
+**Hoe ik me voel:**  
 
 ---
 
-## Dare, Care, Share (#137)
+## 🎯 Dare, Care, Share (#137)
+
+### Dare
+
+### Care
+
+### Share
+
+---
+
+## 🏆 Original 4 (#55)
+
+### What did we do well, that if we didn’t discuss we might forget?
+
+### What did we learn?
+
+### What should we do differently next time?
+
+### What still puzzles us?
+
+---
+
+## 💡 Three by Three (#125)
+
+1.  
+2.  
+3.  
+
+---
+
+## 🧠 Note to Self (#104)
+
+---
+
+# 📝 Retrospective Kim
+
+## 🍊 Give me a face (#114)
+
+---
+
+## 🎯 Dare, Care, Share (#137)
+
+### Dare
+
+### Care
+
+### Share
+
+---
+
+## 🏆 Original 4 (#55)
+
+### What did we do well, that if we didn’t discuss we might forget?
+
+### What did we learn?
+
+### What should we do differently next time?
+
+### What still puzzles us?
+
+---
+
+## 💡 Three by Three (#125)
+
+1.  
+2.  
+3.  
+
+---
+
+## 🧠 Note to Self (#104)
+
+----
+
+## 🍊 Give me a face (#114)
+
+<img width="372" height="272" alt="Screenshot 2025-10-31 at 10 00 06" src="https://github.com/user-attachments/assets/1c95eba7-371f-4afe-a9b5-d9593d7f8391" />
+
+- Ik voel me normaal
+
+---
+
+## 🎯 Dare, Care, Share (#137)
 
 ### Dare
 - Begin van de sprint een plan maken wat we willen bereiken deze sprint en wat we daarvoor nodig hebben zodat een afgebakend doel voor ons hebben.
@@ -22,7 +106,7 @@ Ik voel me normaal
 
 ---
 
-## Original 4 (#55)
+## 🏆 Original 4 (#55)
 
 ### What did we do well, that if we didn’t discuss we might forget?
 - Ik vind dat iedereen op een goede manier heeft gefunctioneerd in het team; de opdracht is daardoor veel duidelijker geworden. Aan het begin was het best overweldigend, maar ik krijg nu al een beeld over hoe bepaalde functionaliteiten uitgewerkt kunnen worden in code en welke code-technieken zouden kunnen helpen.
@@ -39,7 +123,7 @@ Ik voel me normaal
 
 ---
 
-## Three by Three (#125)
+## 💡 Three by Three (#125)
 
 1. Aan het begin bij de sprintplanning een kort overleg plannen met doelen die we willen bereiken deze sprint.  
 2. Consistent houden aan de daily-standups op de dagen die we hebben genoteerd in de `CONTRIBUTING.md`  
@@ -48,5 +132,5 @@ Ik voel me normaal
 
 ---
 
-## Note to Self (#104)
+## 🧠 Note to Self (#104)
 - Volgende sprint wil ik een kickoff-overleg houden om doelen voor de sprint duidelijk te stellen.
