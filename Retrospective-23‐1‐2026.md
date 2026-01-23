@@ -2,7 +2,7 @@
 Sprint: `Sprint 18`  
 Datum: `23-1-2026`  
 
-## Süleyman
+# Süleyman
 ---
 
 ## 🌡️ Opening — Weather Report *(Retromat #73)*
@@ -113,7 +113,7 @@ Beantwoord gezamenlijk:
 > Sluit af met één woord dat jouw gevoel over deze sprint samenvat.
 
 
-## Kim
+# Kim
 ---
 
 ## 🌡️ Opening — Weather Report *(Retromat #73)*
@@ -224,7 +224,7 @@ Beantwoord gezamenlijk:
 > Sluit af met één woord dat jouw gevoel over deze sprint samenvat.
 
 
-## Ravi
+# Ravi
 ---
 
 ## 🌡️ Opening — Weather Report *(Retromat #73)*
