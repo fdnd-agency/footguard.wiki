@@ -2,8 +2,10 @@
 Sprint: `Sprint 18`  
 Datum: `23-1-2026` 
 
-[Suleyman](#Suleyman) 
-[Suleyman](#Suleyman)
+Quick link:
+- [Suleyman](#Suleyman) 
+- [Kim](#Kim)
+- [Ravi](#Ravi)
 
 # Süleyman
 ---
