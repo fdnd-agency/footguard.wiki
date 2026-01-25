@@ -93,18 +93,12 @@ Dat we meer op locatie zouden werken
 
 # Kim
 ---
-
 ## 🌡️ Opening — Weather Report *(Retromat #73)*
 
-> Beschrijf de sprint als weer en licht dit kort toe.
-
-- ☀️ Zonnig  
-- ⛅ Wisselvallig  
-- 🌧️ Regenachtig  
-- 🌩️ Stormachtig  
+- ☀️ **Zonnig**
 
 **Toelichting:**
--  
+- Ondanks dat de samenwerking grotendeels online plaatsvond en er weinig vaste overlegmomenten waren, is de sprint goed verlopen. Met behulp van issues, commits en tussentijds contact via Teams bleef het overzicht behouden en voelde de samenwerking uiteindelijk soepel aan.
 
 ---
 
@@ -112,95 +106,97 @@ Dat we meer op locatie zouden werken
 
 ### Start
 Wat moeten we **gaan doen** om beter te werken?
--  
+- Af en toe een vast kort overlegmoment inplannen om beter zicht te houden op waar iedereen aan werkt.
 
 ### Stop
 Wat moeten we **bewust stoppen**?
--  
+- Ervan uitgaan dat voor iedereen altijd duidelijk is wie met welke taak bezig is.
 
 ### Continue
 Wat werkt goed en moeten we **vasthouden**?
--  
+- Het gebruik van issues en commits om voortgang inzichtelijk te maken.
+- Tussentijds contact via Teams om af te stemmen wanneer dat nodig is.
+- De zelfstandige manier van werken binnen het team.
 
 ---
 
 ## 🧭 Alignment — Expectation Mapping *(Retromat #145)*
 
-Beantwoord eerst individueel, daarna gezamenlijk bespreken.
+- Wat **dacht ik** dat het sprintdoel was?  
+  Het afronden van de resterende taken en het project gereedmaken voor overdracht.
 
-- Wat **dacht ik** dat het sprintdoel was?
-- Wat **was** het sprintdoel daadwerkelijk?
-- Waar zat het verschil?
+- Wat **was** het sprintdoel daadwerkelijk?  
+  Het netjes afronden van het project en zorgen voor een duidelijke oplevering richting het volgende team.
+
+- Waar zat het verschil?  
+  Er was weinig verschil; het sprintdoel was duidelijk en werd gedeeld binnen het team.
 
 **Gezamenlijke conclusie:**
--  
+- Ondanks de online samenwerking was er voldoende alignment over het sprintdoel.
 
 ---
 
 ## 🔍 Samenwerking — Team Radar *(Retromat #88)*
 
-Score elk aspect van **1 (laag)** tot **5 (hoog)**.
-
 | Aspect | Score |
 |------|------:|
-| Communicatie | |
-| Focus | |
-| Zelfstandigheid | |
-| Hulp vragen | |
-| Afstemming | |
+| Communicatie | 4 |
+| Focus | 4 |
+| Zelfstandigheid | 5 |
+| Hulp vragen | 4 |
+| Afstemming | 3 |
 
 **Wat valt op aan deze scores?**
--  
+- De afstemming scoort iets lager door het gebrek aan vaste overlegmomenten, maar dit werd grotendeels opgevangen door duidelijke issues, commits en tussentijds online contact.
 
 ---
 
 ## ⚙️ Werkstroom — Bottleneck Game *(Retromat #91)*
 
-Beantwoord gezamenlijk:
+- Waar wachtten we het meest op?  
+  Op duidelijkheid over wie waar mee bezig was tijdens bepaalde momenten in de sprint.
 
-- Waar wachtten we het meest op?
-- Wat had eerder gesignaleerd kunnen worden?
-- Wat blokkeerde de voortgang?
+- Wat had eerder gesignaleerd kunnen worden?  
+  Het ontbreken van vaste overlegmomenten voor statusupdates.
+
+- Wat blokkeerde de voortgang?  
+  Dit zorgde soms voor korte vertraging, maar werd meestal snel opgelost via online afstemming.
 
 **Grootste bottleneck deze sprint:**
--  
+- Het bijhouden van voortgang door voornamelijk online samenwerking zonder vaste overleggen.
 
 ---
 
 ## 📌 Teamafspraken — Agreements *(Retromat #16)*
 
-> Formuleer maximaal **3 concrete afspraken** voor de volgende sprint.
-
-1.  
-2.  
-3.  
+1. We plannen minimaal één vast kort overlegmoment per sprint.  
+2. We blijven actief gebruikmaken van issues en commits om voortgang inzichtelijk te houden.  
+3. We blijven laagdrempelig tussentijds contact zoeken via Teams.
 
 ---
 
 ## 🔬 Verbeter-experiment — Hypothesis *(Retromat #132)*
 
-> Als we **[actie]** doen, verwachten we dat **[effect]** optreedt, omdat **[reden]**.
-
-- Actie:
-- Verwacht effect:
-- Hoe meten we succes:
+- **Actie:** We voegen een vast wekelijks online check-in moment toe.  
+- **Verwacht effect:** Meer overzicht in wie waar aan werkt en minder onduidelijkheid.  
+- **Hoe meten we succes:** Minder vragen over voortgang en duidelijkere taakverdeling gedurende de sprint.
 
 ---
 
 ## 🧠 Individuele Reflectie — I Like / I Wish *(Retromat #52)*
 
 ### I Like
--  
+- Dat de samenwerking, ondanks de online setting, uiteindelijk prima verliep.
+- De manier waarop issues, commits en Teams-contact het gebrek aan overleg goed opvingen.
 
 ### I Wish
--  
+- Dat er iets meer structuur was in overlegmomenten tijdens de sprint.
 
 ---
 
 ## 🏁 Afsluiting — One Word Close *(Retromat #118)*
 
-> Sluit af met één woord dat jouw gevoel over deze sprint samenvat.
-
+**Soepel**
 
 # Ravi
 ---
