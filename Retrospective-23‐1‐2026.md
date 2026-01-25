@@ -267,29 +267,6 @@ Score elk aspect van **1 (laag)** tot **5 (hoog)**.
 Mij valt op dat zelfstandigheid en communicatie een sterk punt is die het hele verloop van het project aanwezig was.
 ---
 
-## ⚙️ Werkstroom — Bottleneck Game *(Retromat #91)*
-
-Beantwoord gezamenlijk:
-
-- Waar wachtten we het meest op?
-- Wat had eerder gesignaleerd kunnen worden?
-- Wat blokkeerde de voortgang?
-
-**Grootste bottleneck deze sprint:**
--  
-
----
-
-## 📌 Teamafspraken — Agreements *(Retromat #16)*
-
-> Formuleer maximaal **3 concrete afspraken** voor de volgende sprint.
-
-1.  
-2.  
-3.  
-
----
-
 ## 🔬 Verbeter-experiment — Hypothesis *(Retromat #132)*
 
 > Als we **[actie]** doen, verwachten we dat **[effect]** optreedt, omdat **[reden]**.
