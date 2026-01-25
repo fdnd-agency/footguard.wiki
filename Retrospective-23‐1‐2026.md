@@ -303,17 +303,18 @@ Beantwoord gezamenlijk:
 ## 🧠 Individuele Reflectie — I Like / I Wish *(Retromat #52)*
 
 ### I Like
--  
+-  De samenwerking en initiatief van ieder lid
 
 ### I Wish
 -  
-
+Meer fysiek samenwerken met elkaar op bijvoorbeeld de dinsdag of donderdag
 ---
 
 ## 🏁 Afsluiting — One Word Close *(Retromat #118)*
 
 > Sluit af met één woord dat jouw gevoel over deze sprint samenvat.
 
+- Positief
 
 
 
