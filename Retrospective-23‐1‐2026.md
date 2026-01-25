@@ -21,7 +21,9 @@ Quick link:
 
 **Toelichting:**
 -  
+
 Want we waren natuurlijk gefocust op het afronden van de alle taken die we hebben. Ook waren we de laatste week weer bezig met de handover van het project dus hebben we sommige dingen toch gelaten voor de volgende studenten die hier aan gaan werken. Daarom denk ik dat het wisselde tussen we redden het nu en de volgende kunnen het doen.
+
 ---
 
 ## 🧠 Perspective Shift — Start / Stop / Continue *(Retromat #26)*
