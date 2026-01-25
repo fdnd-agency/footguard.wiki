@@ -208,13 +208,14 @@ Beantwoord gezamenlijk:
 > Beschrijf de sprint als weer en licht dit kort toe.
 
 - ☀️ Zonnig  
-- ⛅ Wisselvallig  
+- ⛅ _**Wisselvallig ** _
 - 🌧️ Regenachtig  
 - 🌩️ Stormachtig  
 
 **Toelichting:**
 -  
-
+Ik vond dat de sprint goed verliep. We waren voornamelijk bezig met het afronden van onze taken om het project netjes over te dragen aan het volgende team dat hiermee verder zal werken. Hierdoor hebben we gezorgd voor een duidelijke en overzichtelijke afsluiting.
+Wel hebben we niet alle taken kunnen uitvoeren die we wilden, vandaar wisselvallig.
 ---
 
 ## 🧠 Perspective Shift — Start / Stop / Continue *(Retromat #26)*
@@ -222,7 +223,7 @@ Beantwoord gezamenlijk:
 ### Start
 Wat moeten we **gaan doen** om beter te werken?
 -  
-
+De communicatie verliep soepel. Wel zou het misschien handig zijn om gezamenlijk een soort planning te maken tijdes de sprint planning om onze doelen voor de sprint duidelijk te maken.
 ### Stop
 Wat moeten we **bewust stoppen**?
 -  
@@ -230,7 +231,7 @@ Wat moeten we **bewust stoppen**?
 ### Continue
 Wat werkt goed en moeten we **vasthouden**?
 -  
-
+De communicatie gaat soepel. Zowel op locatie als remote houden we elkaar goed op de hoogte met gebeurtenissen.
 ---
 
 ## 🧭 Alignment — Expectation Mapping *(Retromat #145)*
@@ -238,8 +239,11 @@ Wat werkt goed en moeten we **vasthouden**?
 Beantwoord eerst individueel, daarna gezamenlijk bespreken.
 
 - Wat **dacht ik** dat het sprintdoel was?
+  - Al het werk afronden en gereedmaken voor het volgende team die gaat werken aan het project
 - Wat **was** het sprintdoel daadwerkelijk?
+  - Ik denk dat het goed overeenkomt met wat ik hierboven heb vermeldt
 - Waar zat het verschil?
+  - Geen verschil
 
 **Gezamenlijke conclusie:**
 -  
@@ -252,15 +256,15 @@ Score elk aspect van **1 (laag)** tot **5 (hoog)**.
 
 | Aspect | Score |
 |------|------:|
-| Communicatie | |
-| Focus | |
-| Zelfstandigheid | |
-| Hulp vragen | |
-| Afstemming | |
+| Communicatie | 5|
+| Focus | 4|
+| Zelfstandigheid |5 |
+| Hulp vragen |4 |
+| Afstemming |4 |
 
 **Wat valt op aan deze scores?**
 -  
-
+Mij valt op dat zelfstandigheid en communicatie een sterk punt is die het hele verloop van het project aanwezig was.
 ---
 
 ## ⚙️ Werkstroom — Bottleneck Game *(Retromat #91)*
