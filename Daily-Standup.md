@@ -17,5 +17,20 @@
 **Blockers:**
 - We have not received the briefing yet.
 
-**Yamen:** Yesterday I worked on this [issue](https://github.com/fdnd-agency/footguard/issues/234) and created a pull request for the fixes. I also added a few more test issues [link](https://github.com/fdnd-agency/footguard/issues/233). 
-After that, I reviewed my team member Razan's work and provided her with feedback [Pull request](https://github.com/fdnd-agency/footguard/pull/236)
+<hr>
+
+**Yamen:**
+
+**Done:**
+- Yesterday I worked on this [issue](https://github.com/fdnd-agency/footguard/issues/234).
+- I also created a pull request for the issue i fixed.
+- Also added a few more test issues [link](https://github.com/fdnd-agency/footguard/issues/233). \
+- We did a Scrum poker.
+- After that, I reviewed my team member Razan's work and provided her with feedback [Pull request](https://github.com/fdnd-agency/footguard/pull/236)
+
+**Today:** 
+- I will write few more issues for the project. 
+- I will also do a code review for issue #235
+- And write a new issue.
+
+
