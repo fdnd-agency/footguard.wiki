@@ -19,5 +19,5 @@ After that, I reviewed my team member Razan's work and provided her with feedbac
 - And write a new issue.
 
 ### Blockers
-- None.
+- We have not received the briefing yet.
 
