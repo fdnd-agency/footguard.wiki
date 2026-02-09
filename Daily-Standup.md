@@ -52,3 +52,18 @@
 **Blockers:**
 - We have not received the briefing yet.
 
+**Yamen**
+
+**Done:**
+- I have made this [pull requests ](https://github.com/fdnd-agency/footguard/pull/241) to update the contributing.
+- I have made this [pull requests](https://github.com/fdnd-agency/footguard/pull/240) to update the handover. 
+- I also created few more issues to fix the code and errors inside also for adding the write info for the page.
+- I also read few things about the CI/CD pipeline.
+
+**Today:** 
+- I plan to work on fixen the dubble code and commponetes 
+- also adding few issue that we still need
+
+**Blockers:**
+- We have not received the briefing yet.
+
