@@ -1,4 +1,4 @@
-# 2026 02 06
+# 2026-02-06
 
 ## 
  
@@ -35,7 +35,7 @@
 
 <hr>
 
-# 2026 02 09
+# 2026-02-09
 
 **Razan**
 
@@ -51,6 +51,7 @@
 
 **Blockers:**
 - We have not received the briefing yet.
+
 
 **Yamen:**
 
