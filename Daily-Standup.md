@@ -37,3 +37,18 @@
 
 # 2026 02 09
 
+**Razan**
+
+**Done:**
+- I reviewed issue #235
+- I merged my issue #220. 
+- I also created three new issues.
+- I worked on the CI/CD pipeline.
+
+**Today:** 
+- I plan to review more issues 
+- Continue fixing ESLint errors in the CI/CD pipeline.
+
+**Blockers:**
+- We have not received the briefing yet.
+
