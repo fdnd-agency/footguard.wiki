@@ -75,6 +75,7 @@
 
 <hr>
 
+
 # 2026-02-10
 
 **Razan**
@@ -90,8 +91,21 @@
 - No blockers.
 
 
+<hr>
 
 **Yamen:**
+
+**Done:**
+- I finsh writing the briefing with the question that i will ask for the client in [figma](https://www.figma.com/design/CNlARnfpaU0koXgKTTtxhM/Stage?node-id=128-500&t=9bWkEvihFCGkjqxa-4).
+- I start with looking for ispertion and making the desing for the profile page.
+
+
+**Today:** 
+- We will meet with the client
+- I will document the answers I received from the client and add them to Figma
+
+**Blockers:**
+- No blockers.
 
 
 <hr>
@@ -102,7 +116,7 @@
 
 **Done:**
 - I did a meeting with the Product Owner.
-- I have written down all the questions from the meeting so I can start working on the debriefing as well.
+- I will write down all the questions from the meeting so I can start working on the debriefing as well.
 
 **Today:** 
 - Working on the debriefing. 
@@ -111,7 +125,21 @@
 **Blockers:**
 - No blockers.
 
-
+<hr>
 
 **Yamen:**
+
+**Done:**
+- I finsh writing all the questions and answer we had in the meeting with the client [in figma.](https://www.figma.com/design/CNlARnfpaU0koXgKTTtxhM/Stage?node-id=144-24&t=9bWkEvihFCGkjqxa-4)
+- I did check few issues that we work on and add better description for them [like this one](https://github.com/fdnd-agency/footguard/issues/242?issue=fdnd-agency%7Cfootguard%7C244).
+
+**Today:** 
+- Working on the debriefing
+- Adding the missing issues that we need to work on
+- Creating poker planning for new issues and existing issues that don't have poker planning yet
+
+**Blockers:**
+- No blockers.
+
+<hr>
 
