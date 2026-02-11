@@ -105,7 +105,7 @@
 
 **Today:** 
 - Working on the debriefing. 
-- Create a plan for the PO.
+- Create a plan for the Product Owner.
 
 **Blockers:**
 - No blockers.
