@@ -134,7 +134,7 @@
 - I did check few issues that we work on and add better description for them [like this one](https://github.com/fdnd-agency/footguard/issues/242?issue=fdnd-agency%7Cfootguard%7C244).
 
 **Today:** 
-- Working on the debriefing
+- Working on the debriefing en send it to the client
 - Adding the missing issues that we need to work on
 - Creating poker planning for new issues and existing issues that don't have poker planning yet
 
