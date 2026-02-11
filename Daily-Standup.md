@@ -91,3 +91,26 @@
 
 
 **Yamen:**
+
+
+<hr>
+
+# 2026-02-11
+
+**Razan**
+
+**Done:**
+- I did a meeting with the Product Owner.
+- I have written down all the questions from the meeting so I can start working on the debriefing as well.
+
+**Today:** 
+- Working on the debriefing. 
+- Create a plan for the PO.
+
+**Blockers:**
+- No blockers.
+
+
+
+**Yamen:**
+
