@@ -81,6 +81,7 @@
 
 **Done:**
 - I have been working on resolving the CI/CD pipeline errors and have fixed all ESLint issues.
+- I have also prepared a few questions for the meeting.
 
 **Today:** 
 - Today, I will have a meeting with the Product Owner. 
