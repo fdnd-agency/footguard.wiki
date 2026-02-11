@@ -72,3 +72,22 @@
 
 1. We still haven't met with the client
 
+
+<hr>
+
+# 2026-02-10
+
+**Razan**
+
+**Done:**
+- I have been working on resolving the CI/CD pipeline errors and have fixed all ESLint issues.
+
+**Today:** 
+- Today, I will have a meeting with the Product Owner. 
+
+**Blockers:**
+- No blockers.
+
+
+
+**Yamen:**
