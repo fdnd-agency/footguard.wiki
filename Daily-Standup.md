@@ -143,3 +143,21 @@
 
 <hr>
 
+
+# 2026-02-12
+
+**Razan**
+
+**Done:**
+- The debriefing has been written, shared with the Product Owner, and approved.
+- The issue board has been cleaned up.
+- Issues have been updated according to the debriefing.
+
+**Today:** 
+- New feature issues have been created.
+- Scrum Poker estimation for these items.
+
+**Blockers:**
+- No blockers.
+
+<hr>
