@@ -161,3 +161,22 @@
 - No blockers.
 
 <hr>
+
+
+# 2026-02-13
+
+**Razan**
+
+**Done:**
+- I wrote feature issues.
+- I did Scrum poker.
+- I created a design sketch idea for the login page. https://www.figma.com/design/CNlARnfpaU0koXgKTTtxhM/Stage?node-id=143-108&p=f&t=uC3JujPxnrVbRA5S-0  
+
+**Today:** 
+- I will adjust the design of the login page in the mobile version.
+- I will also write a new feature issue for the frontend login page.
+
+**Blockers:**
+- No blockers.
+
+<hr>
