@@ -117,6 +117,7 @@
 **Done:**
 - I did a meeting with the Product Owner.
 - I will write down all the questions from the meeting so I can start working on the debriefing as well.
+- I gave a short presentation to the team about the CI/CD pipeline.
 
 **Today:** 
 - Working on the debriefing. 
@@ -175,6 +176,7 @@
 **Today:** 
 - I will adjust the design of the login page in the mobile version.
 - I will also write a new feature issue for the frontend login page.
+- Working on my POP assignment.
 
 **Blockers:**
 - No blockers.
