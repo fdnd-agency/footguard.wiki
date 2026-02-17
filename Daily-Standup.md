@@ -193,3 +193,20 @@
 
 **Blockers:**
 - No blockers.
+
+<hr>
+
+
+# 2026-02-16
+
+**Razan**
+
+**Done:**
+- I worked on issue #260 (login page).
+- I worked on my own assignment (POP).
+
+**Today:** 
+- I will continue working on issue #260.
+
+**Blockers:**
+- No blockers.
