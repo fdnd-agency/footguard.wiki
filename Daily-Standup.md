@@ -275,3 +275,38 @@
 
 **Blockers:**
 - No blockers.
+
+
+<hr>
+
+**Razan**
+
+**Done:**
+- Continue working on issue #260.
+- I worked on my own assignment (POP).
+
+**Today:** 
+- Bug fix on issue #260.
+- Start working on issue #252
+
+**Blockers:**
+- Probleem with VScode app.
+
+<hr>
+
+# 2026-02-18
+
+**Razan**
+
+**Done:**
+- Fix issue #260.
+- Working on issue #252.
+
+**Today:** 
+- Issue #260 in review and pull request.
+- Working on issue #252.
+
+**Blockers:**
+- No blockers.
+
+<hr>
