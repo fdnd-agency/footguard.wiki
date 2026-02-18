@@ -235,3 +235,43 @@
 
 **Blockers:**
 - No blockers.
+
+<hr>
+
+**Yamen:**
+
+**Done:**
+
+- I  started working on the profile page design in [Figma](https://www.figma.com/design/CNlARnfpaU0koXgKTTtxhM/Footguard-Stage?node-id=281-832&t=x9PqtbS0c4WuRaU3-1).
+- I added descriptions to several issues with [better user stores and epics](https://github.com/fdnd-agency/footguard/issues/251).
+
+**Today:** 
+
+- I will continue working on the profile page design.
+- I will add more detailed descriptions for remaining issues.
+
+
+**Blockers:**
+- No blockers.
+
+<hr>
+
+
+# 2026-02-17
+
+**Yamen:**
+
+**Done:**
+
+- I finalize the profile page design for mobile and desktop.
+- II updated [issue descriptions](https://github.com/fdnd-agency/footguard/issues/251?issue=fdnd-agency%7Cfootguard%7C258) with more detailed information.
+
+**Today:** 
+
+- I worked on the group page design and layout.
+- I updated issue descriptions with more detailed information.
+- Adding Moscow planning, labels.
+
+
+**Blockers:**
+- No blockers.
