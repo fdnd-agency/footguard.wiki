@@ -310,3 +310,24 @@
 - No blockers.
 
 <hr>
+
+**Yamen:**
+
+**Done:**
+
+- Completed the profile page and group design for both mobile and desktop.
+- Updated the issues and added sub-issues for each user story I'll be working on.
+
+**Today:** 
+
+- Adding more sub-issues for the group page and the profile page.
+- Fixing a bug on the login page (background photo).
+- Adding poker planning, MoSCoW prioritization, and labels for the new issues.
+- Writing [the questions](https://www.figma.com/design/CNlARnfpaU0koXgKTTtxhM/Footguard-Stage?node-id=328-832&t=6t2LUsiEZNvDa9i8-4) I'll ask the client.
+
+
+**Blockers:**
+- No blockers.
+
+
+<hr>
