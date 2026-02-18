@@ -194,6 +194,7 @@
 - I will adjust the design of the login page in the mobile version.
 - I will also write a new feature issue for the frontend login page.
 - Working on my POP assignment.
+- working on loging desing and give feedback
 
 **Blockers:**
 - No blockers.
