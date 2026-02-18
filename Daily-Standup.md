@@ -161,6 +161,23 @@
 **Blockers:**
 - No blockers.
 
+
+**Yamen:**
+
+**Done:**
+- I finished writing the debriefing and sent it to the client.
+- I added more epic issues for the features the client requested.
+- I cleaned up the project board.
+
+**Today:** 
+- I will work on adding user stories for the issues.
+- I will add more features based on client requirements.
+- 
+
+**Blockers:**
+- No blockers.
+
+
 <hr>
 
 
@@ -187,12 +204,19 @@
 
 **Done:**
 
+- I added the [debriefing issues ](https://github.com/fdnd-agency/footguard/issues/246)with the client's responses and identified future work that needs to be done.
+- I added more issues and user stories to the project.
 
 **Today:** 
 
+- I will work on adding the user stories.
+- planning poker with team for existing issues.
+- I will collect inspiration for the profile page design.
 
 **Blockers:**
 - No blockers.
+
+
 
 <hr>
 
