@@ -331,3 +331,21 @@
 
 
 <hr>
+
+# 2026-02-19
+
+**Razan**
+
+**Done:**
+- Issue #260 in review (PR).
+- Preparation for our Sprint Review 1
+
+**Today:** 
+- Working on issue #252.
+- Sprint Review with team and PO.
+
+**Blockers:**
+- No blockers.
+
+<hr>
+
