@@ -11,6 +11,7 @@ Start a short conversation e.g. by asking:
 Did anything surprise you?
 What patterns do you see? What do they mean for you as a team?
 
+
 ### Yamen:
 
 **Pround:** 
@@ -65,7 +66,7 @@ Prepare a flip chart with 2 columns, a slim one for 'Rating' and a wide one for 
 
 <hr>
 
-**Yamen:**
+### Yamen:
 
 ## Rating:
  8 out of 10 — The sprint went well overall. We cleaned up the project, organized the issues, and worked well as a team. But there is still room to improve, especially in how we prepare for client meetings.
@@ -81,7 +82,7 @@ Prepare a flip chart with 2 columns, a slim one for 'Rating' and a wide one for 
 <hr>
 
 
-**Razan**:
+### Razan:
 
 ## Rating
 8 out of 10
