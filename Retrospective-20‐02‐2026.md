@@ -28,7 +28,6 @@ What patterns do you see? What do they mean for you as a team?
 ### Razan:
 
 **Pround:**
-- I am proud of how well the team collaborates. Everyone is willing to help when needed.
 - The communication within the team is clear and open.
 - As a software development student, I am proud that I adapted well to working with frontend and design students, even though this way of working is new for me.
 - I feel that we respect each other’s ideas and feedback.
