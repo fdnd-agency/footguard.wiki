@@ -324,6 +324,7 @@
 - Fixing a bug on the login page (background photo).
 - Adding poker planning, MoSCoW prioritization, and labels for the new issues.
 - Writing [the questions](https://www.figma.com/design/CNlARnfpaU0koXgKTTtxhM/Footguard-Stage?node-id=328-832&t=6t2LUsiEZNvDa9i8-4) I'll ask the client.
+- getting feedback for the profile and group page design.
 
 
 **Blockers:**
@@ -331,6 +332,8 @@
 
 
 <hr>
+
+
 
 # 2026-02-19
 
@@ -349,3 +352,42 @@
 
 <hr>
 
+
+**Yamen:**
+
+
+**Done:**
+
+- I finished the group page and the profile page, new designs for mobile and desktop in Figma.
+- Updated the issues and added sub-issues for each user story.
+
+**Today:** 
+
+- Sprint Review with client.
+- Writing more [questions](https://www.figma.com/design/CNlARnfpaU0koXgKTTtxhM/Footguard-Stage?node-id=328-832&t=6t2LUsiEZNvDa9i8-4) that  I'll ask the client.
+
+
+**Blockers:**
+- No blockers.
+
+<hr>
+
+
+# 2026-02-20
+
+**Yamen:**
+
+
+**Done:**
+
+
+
+**Today:** 
+
+
+
+
+**Blockers:**
+- No blockers.
+
+<hr>
