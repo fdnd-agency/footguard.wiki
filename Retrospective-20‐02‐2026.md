@@ -13,16 +13,22 @@ What patterns do you see? What do they mean for you as a team?
 
 ### Yamen:
 
-**Pround:** that we managed to clean up the entire project by removing unused code, files, and that we successfully created and organized all epics and user stories in GitHub issues.
+**Pround:** 
+- that we managed to clean up the entire project by removing unused code, files, and that we successfully created and organized all epics and user stories in GitHub issues.
 The teamwork this sprint was great our communication was clear and open, which made collaboration smooth and effective.
 
-<hr>
 
 **Sorry:** that the project was not properly prepared for us as the incoming team. There were many open issues that were never mentioned during the handover, along with unused code left in the codebase and poorly written issue descriptions that made it difficult to understand what had already been done and what still needed to be addressed.
 
 We also should have prepared better for the sprint review so we didn't miss any points we had already worked on, and so we could clearly communicate all our thoughts and findings to the client.
 
 <hr>
+
+## Did anything surprise you?
+I was surprised by how much cleanup the project actually needed. Going through the code and the open issues made me realize that a proper handover process is more important than I thought, it can really slow a new team down if things are not well documented or organized.
+
+## What patterns do you see? What do they mean for you as a team?
+I see that we work well together under pressure and are willing to put in the extra effort to get things organized. Our communication is strong, and we don't hesitate to help each other out. If we keep this up and also improve our sprint review preparation, we'll be able to present our work more confidently to the client.
 
 
 ### Razan:
