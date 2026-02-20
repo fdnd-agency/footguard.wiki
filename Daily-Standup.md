@@ -380,11 +380,14 @@
 
 **Done:**
 
+- I created [issue #271](https://github.com/fdnd-agency/footguard/issues/271) for the Sprint Review and documented the client feedback that we need to work on for the upcoming sprint.
+- I created the retrospective [specification](https://github.com/fdnd-agency/footguard/wiki/Retrospective-20%E2%80%9002%E2%80%902026) for this sprint with my team, and we completed 2 retrospective activities.
+
 
 
 **Today:** 
 
-
+- Working on the Figma design for the group page.
 
 
 **Blockers:**
