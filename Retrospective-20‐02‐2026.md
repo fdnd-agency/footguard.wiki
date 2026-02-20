@@ -72,13 +72,6 @@ Prepare a flip chart with 2 columns, a slim one for 'Rating' and a wide one for 
 ## Rating:
  8 out of 10 — The sprint went well overall. We cleaned up the project, organized the issues, and worked well as a team. But there is still room to improve, especially in how we prepare for client meetings.
 
-## Actions to make it a 10/10:
-
-- Prepare better for the sprint review by going through all completed work beforehand so we don't forget to mention anything to the client.
-- Break down large issues into smaller tasks so they are easier to estimate and finish within the sprint.
-- Take more time to review issue descriptions so they are clear and easy to understand for everyone.
-- made
-- Set a deadline to finish everything one day before the sprint review so we have enough time to prepare and review our work.
 
 <hr>
 
@@ -91,4 +84,10 @@ I think the iteration went well overall. Collaboration and communication were st
 
 <hr>
 
-## Actions to make it a 10/10
+## Actions to make it a 10/10:
+
+- Prepare better for the sprint review by going through all completed work beforehand so we don't forget to mention anything to the client.
+- Break down large issues into smaller tasks so they are easier to estimate and finish within the sprint.
+- Take more time to review issue descriptions so they are clear and easy to understand for everyone.
+- made
+- Set a deadline to finish everything one day before the sprint review so we have enough time to prepare and review our work.
