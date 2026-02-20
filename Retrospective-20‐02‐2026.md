@@ -66,8 +66,6 @@ Prepare a flip chart with 2 columns, a slim one for 'Rating' and a wide one for 
 
 **Razan**:
 
-<hr>
-
 ## Rating
 8 out of 10
 I think the iteration went well overall. Collaboration and communication were strong, and we managed to deliver our work. However, there are still areas where we can improve.
