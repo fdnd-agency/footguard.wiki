@@ -15,7 +15,11 @@ What patterns do you see? What do they mean for you as a team?
 **Yamen:**
 
 Pround: Proud that we managed to clean up the entire project by removing unused code, files, and that we successfully created and organized all epics and user stories in GitHub issues.
+
 <hr>
+
+Sorry:
+
 
 
 **Razan**:
