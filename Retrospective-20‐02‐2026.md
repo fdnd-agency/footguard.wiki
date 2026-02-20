@@ -14,7 +14,7 @@ What patterns do you see? What do they mean for you as a team?
 <hr>
 
 
-**Yamen:**
+### Yamen:
 
 **Pround:** that we managed to clean up the entire project by removing unused code, files, and that we successfully created and organized all epics and user stories in GitHub issues.
 
