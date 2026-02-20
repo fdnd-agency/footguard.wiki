@@ -394,3 +394,24 @@
 - No blockers.
 
 <hr>
+
+**Razan:**
+
+
+**Done:**
+
+- Sprint Review with client.
+- Working on issue #252
+
+
+
+**Today:** 
+
+- Retrospective with the team.
+- Working on issue #252.
+
+
+**Blockers:**
+- No blockers.
+
+<hr>
