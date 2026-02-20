@@ -11,16 +11,16 @@ Start a short conversation e.g. by asking:
 Did anything surprise you?
 What patterns do you see? What do they mean for you as a team?
 
-<hr>
-
-
 ### Yamen:
 
 **Pround:** that we managed to clean up the entire project by removing unused code, files, and that we successfully created and organized all epics and user stories in GitHub issues.
+The teamwork this sprint was great our communication was clear and open, which made collaboration smooth and effective.
 
 <hr>
 
 **Sorry:** that the project was not properly prepared for us as the incoming team. There were many open issues that were never mentioned during the handover, along with unused code left in the codebase and poorly written issue descriptions that made it difficult to understand what had already been done and what still needed to be addressed.
+
+We also should have prepared better for the sprint review so we didn't miss any points we had already worked on, and so we could clearly communicate all our thoughts and findings to the client.
 
 <hr>
 
