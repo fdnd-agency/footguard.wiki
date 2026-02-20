@@ -66,6 +66,7 @@ Prepare a flip chart with 2 columns, a slim one for 'Rating' and a wide one for 
 
 <hr>
 
+
 ### Yamen:
 
 ## Rating:
