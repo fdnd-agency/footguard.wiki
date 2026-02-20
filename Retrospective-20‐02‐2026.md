@@ -11,15 +11,18 @@ Start a short conversation e.g. by asking:
 Did anything surprise you?
 What patterns do you see? What do they mean for you as a team?
 
+<hr>
+
 
 **Yamen:**
 
-Pround: Proud that we managed to clean up the entire project by removing unused code, files, and that we successfully created and organized all epics and user stories in GitHub issues.
+**Pround:** that we managed to clean up the entire project by removing unused code, files, and that we successfully created and organized all epics and user stories in GitHub issues.
 
 <hr>
 
-Sorry:
+**Sorry:** that the project was not properly prepared for us as the incoming team. There were many open issues that were never mentioned during the handover, along with unused code left in the codebase and poorly written issue descriptions that made it difficult to understand what had already been done and what still needed to be addressed.
 
+<hr>
 
 
 **Razan**:
