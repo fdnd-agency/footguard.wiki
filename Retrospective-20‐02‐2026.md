@@ -25,9 +25,27 @@ What patterns do you see? What do they mean for you as a team?
 <hr>
 
 
-**Razan**:
+### Razan:
 
-<hr><hr>
+**Pround:**
+- I am proud of how well the team collaborates. Everyone is willing to help when needed.
+- The communication within the team is clear and open.
+- As a software development student, I am proud that I adapted well to working with frontend and design students, even though this way of working is new for me.
+- I feel that we respect each other’s ideas and feedback.
+- For my first retrospective during my internship, I feel comfortable sharing my thoughts with the team.
+
+
+**Sorry:**
+- We should have prepared better for the sprint review to ensure a smoother presentation.
+- Taking over the project from another team required extra time to clean up and restructure the codebase, as it was not consistently formatted and contained duplicate code.
+
+## Did anything surprise you?
+I was surprised by how structured the planning and issue writing process is. It’s new to me, so it took some time to understand how everything works. I’m still getting used to it, but it’s becoming clearer.
+
+## What patterns do you see? What do they mean for you as a team?
+I see that communication and collaboration are strong points of our team. If we continue communicating openly and improve alignment between development and design, we can become even more efficient and effective as a team.
+
+<hr>
 
 
 
