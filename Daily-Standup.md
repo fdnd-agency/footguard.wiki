@@ -415,3 +415,77 @@
 - No blockers.
 
 <hr>
+
+
+# 2026-03-02
+
+**Razan:**
+
+
+**Done:**
+
+- Retrospective with the team.
+- Improved and organized the issue board.
+- Worked on issue #252.
+
+
+
+**Today:** 
+
+- Sprint planning with the team.
+- Fix feedback for my pull request for issue #260.
+
+
+**Blockers:**
+- No blockers.
+
+
+<hr>
+
+
+# 2026-03-03
+
+**Razan:**
+
+
+**Done:**
+
+- Sprint planning
+- Addressed the PR feedback and merged the pull request for issue #260.
+- Worked on issue #252.
+
+
+
+**Today:** 
+
+- Continue working on issue #252.
+
+
+**Blockers:**
+- No blockers.
+
+
+
+<hr>
+
+
+# 2026-03-04
+
+**Razan:**
+
+
+**Done:**
+
+- Almost finished issue #252 (Waiting for the API key and resend email for the magic link). 
+
+
+
+**Today:** 
+
+- Review the pull request for issue #268.
+- Start working on issue #253 (Session & Cookie Handling).
+
+
+**Blockers:**
+- Waiting for a response from my project leader about the API key.
+
