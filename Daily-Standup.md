@@ -451,9 +451,14 @@
 
 **Today:** 
 - Sprint planning with the team.
-- make first code[ for the profile page. 
-- working on the porfile page issue](https://github.com/fdnd-agency/footguard/issues/251?issue=fdnd-agency%7Cfootguard%7C258).
+- make first code [for the profile page. 
+- working on the [porfile page issue.](https://github.com/fdnd-agency/footguard/issues/251?issue=fdnd-agency%7Cfootguard%7C258)
 
+
+**Blockers:**
+- No blockers.
+
+<hr>
 
 # 2026-03-03
 
@@ -480,6 +485,30 @@
 
 <hr>
 
+**Yamen**
+
+**Done:**
+
+- Sprint planning
+- profile page static code.
+- profile page components.
+- profile page [static code pull request.](https://github.com/fdnd-agency/footguard/pull/272)
+- Worked on [profile page issue.](https://github.com/fdnd-agency/footguard/issues/251?issue=fdnd-agency%7Cfootguard%7C258)
+
+
+
+**Today:** 
+
+- add styling to the porfile page 
+- make pull request for the profile page styling
+
+
+**Blockers:**
+- No blockers.
+
+
+<hr>
+
 
 # 2026-03-04
 
@@ -501,3 +530,52 @@
 **Blockers:**
 - Waiting for a response from my project leader about the API key.
 
+<hr>
+
+
+**Yamen:**
+
+
+**Done:**
+
+- css for the hero and info components for profile card
+- css for profile page
+- styling pull request
+- 
+
+
+
+**Today:** 
+
+- get review on my [pull request for the styling](https://github.com/fdnd-agency/footguard/pull/273).
+- start working on dynamic data.
+
+
+**Blockers:**
+- No blockers.
+
+
+# 2026-03-05
+
+
+**Yamen:**
+
+
+**Done:**
+
+- made issue with ues story for the dynamic data for the profile page
+- fix uesr detail in the [data api directur](https://fdnd-agency.directus.app/admin/content/footguard_users)
+- loading data in the profile page
+
+
+
+**Today:** 
+
+- Make data load into the hero and info profile page components.
+- Create a pull request for the dynamic data.
+- Test the profile page and document the test results.
+- working on the test restuata
+
+
+**Blockers:**
+- No blockers.
