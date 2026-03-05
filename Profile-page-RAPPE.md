@@ -1,3 +1,24 @@
+## No css/Jave script test:
+
+Css
+
+
+<hr>
+
+## Screen reader:
+here it show that screen readernot working as it should be and it need to be fix 
+
+https://github.com/user-attachments/assets/7c1bec36-78c0-4b97-8405-cc44f2a72580
+
+
+<hr>
+
+## Tabe test:
+
+the tabe nafiction is also not working and need work on it
+
+https://github.com/user-attachments/assets/9b489269-bd53-4b9f-bd35-19b18c06d2a9
+
 
 
 <hr>
