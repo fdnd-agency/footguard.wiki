@@ -1,6 +1,7 @@
 ## No css/Jave script test:
 
-this test showing that the prfile page woroing as it show be
+The profile page works correctly without CSS and JavaScript. 
+All content is visible and readable in its plain HTML form. This confirms that the page is built with progressive enhancement in mind.
 
 <img width="350" height="250" alt="Screenshot 2026-03-05 at 22 37 33" src="https://github.com/user-attachments/assets/249bff5c-e55d-46d1-9f9b-b6567b72ba65" />
 
@@ -12,7 +13,8 @@ this test showing that the prfile page woroing as it show be
 <hr>
 
 ## Screen reader:
-here it show that screen readernot working as it should be and it need to be fix 
+The screen reader test revealed issues with the current implementation. The profile information section is not fully accessible. 
+Needs to be fixed.
 
 https://github.com/user-attachments/assets/7c1bec36-78c0-4b97-8405-cc44f2a72580
 
@@ -21,7 +23,7 @@ https://github.com/user-attachments/assets/7c1bec36-78c0-4b97-8405-cc44f2a72580
 
 ## Tabe test:
 
-the tabe nafiction is also not working and need work on it
+The tab navigation test showed that keyboard navigation is not working as expected. Focus states are not clearly visible when tabbing through interactive elements like links and buttons. This makes it difficult for keyboard-only users to navigate the page.
 
 https://github.com/user-attachments/assets/9b489269-bd53-4b9f-bd35-19b18c06d2a9
 
@@ -30,10 +32,14 @@ https://github.com/user-attachments/assets/9b489269-bd53-4b9f-bd35-19b18c06d2a9
 <hr>
 
 ## Lighthoues test:
-### Desktop:
+
+### Desktop: The page scores well on desktop.
+
 <img width="350" height="200" alt="Screenshot 2026-03-05 at 18 34 00" src="https://github.com/user-attachments/assets/94340cd1-13ad-41fd-9c27-ff212317dcdf" />
 
 ### mobile:
+The mobile Lighthouse scores show issues with performance and accessibility that need attention.
+
 <img width="350" height="200" alt="Screenshot 2026-03-05 at 18 47 33" src="https://github.com/user-attachments/assets/6b5ef28f-f39f-4841-b45b-ebb2ba2c885b" />
 <img width="350" height="200" alt="Screenshot 2026-03-05 at 18 47 39" src="https://github.com/user-attachments/assets/85750dcf-e997-41f1-8280-c7b4f0c23f45" />
 <img width="350" height="200" alt="Screenshot 2026-03-05 at 18 47 51" src="https://github.com/user-attachments/assets/30941808-34d1-4d0e-b1ee-4943f6f3886b" />
@@ -43,7 +49,8 @@ https://github.com/user-attachments/assets/9b489269-bd53-4b9f-bd35-19b18c06d2a9
 <hr>
 
 ## Data loading and fail stats:
-Here i show that data load coucutly for the dierctior and if there server off the data will not show in profile card it will show unknow
+The data loads correctly from the Directus API. When the server is offline, the profile card shows "unknown" as a fallback, which is the expected behavior.
+
 <img width="350" height="262" alt="Screenshot 2026-03-05 at 18 13 32" src="https://github.com/user-attachments/assets/244bdd18-ad55-4523-b982-ef729229ab7c" />
 <img width="350" height="262" alt="Screenshot 2026-03-05 at 18 29 41" src="https://github.com/user-attachments/assets/8f92dd73-652e-42c0-81ec-4a13cf0a0de1" />
 
