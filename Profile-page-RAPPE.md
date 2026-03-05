@@ -1,7 +1,12 @@
 ## No css/Jave script test:
 
-Css
+this test showing that the prfile page woroing as it show be 
+<img width="350" height="250" alt="Screenshot 2026-03-05 at 22 37 33" src="https://github.com/user-attachments/assets/249bff5c-e55d-46d1-9f9b-b6567b72ba65" />
 
+
+### No Jave Script:
+
+<img width="350" height="250" alt="Screenshot 2026-03-05 at 22 33 35" src="https://github.com/user-attachments/assets/ad15e99e-2bf6-43ea-bdec-15b79b7a34e4" />
 
 <hr>
 
