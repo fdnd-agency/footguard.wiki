@@ -21,7 +21,7 @@ https://github.com/user-attachments/assets/7c1bec36-78c0-4b97-8405-cc44f2a72580
 
 <hr>
 
-## Tabe test:
+## Tab test:
 
 The tab navigation test showed that keyboard navigation is not working as expected. Focus states are not clearly visible when tabbing through interactive elements like links and buttons. This makes it difficult for keyboard-only users to navigate the page.
 
