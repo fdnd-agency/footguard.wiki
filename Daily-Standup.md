@@ -388,7 +388,7 @@
 **Today:** 
 
 - Working on the Figma design for the group page.
-
+- Give feedback on Razan Pull request
 
 **Blockers:**
 - No blockers.
@@ -441,6 +441,18 @@
 
 
 <hr>
+
+**Yamen**
+
+**Done:**
+- Retrospective with the team.
+- Improved the issues and project board.
+- Woriking on profile page.
+
+**Today:** 
+- Sprint planning with the team.
+- make first code[ for the profile page. 
+- working on the porfile page issue](https://github.com/fdnd-agency/footguard/issues/251?issue=fdnd-agency%7Cfootguard%7C258).
 
 
 # 2026-03-03
