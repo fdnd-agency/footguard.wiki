@@ -583,3 +583,27 @@
 
 **Blockers:**
 - No blockers.
+
+<hr>
+
+**Razan:**
+
+
+**Done:**
+
+- Worked on issue #253.
+- Reviewed the second pull request for issue #268.
+
+
+
+**Today:** 
+
+- Continue working on issue #253.
+
+
+**Blockers:**
+- Sick.
+
+<hr>
+
+
