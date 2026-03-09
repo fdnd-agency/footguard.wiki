@@ -62,7 +62,11 @@ User test scenario:
 
 
 
+
 <hr> 
-## pragressive enhancement
+
+## progressive enhancement:
+For now, there is nothing need js to work in the profile page. If I add something later I will check again 
+but I will check if it is working on old devices and old browther.
 
 
