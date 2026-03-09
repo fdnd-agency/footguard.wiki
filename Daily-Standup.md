@@ -607,3 +607,49 @@
 <hr>
 
 
+2026-03-06
+Yamen:
+
+Done:
+
+- Tested the profile page and documented the test results in the [wiki](https://github.com/fdnd-agency/footguard/wiki/Profile-page-RAPPE).
+- Created few new issues needed for the project, [like converting the groups button into a reusable component.](https://github.com/fdnd-agency/footguard/issues/278)
+- Created an issue for the RAPPE test.
+
+Today:
+
+- Work on the RAPPE test fix the identified issues and document the process in the [RAPPE issue.](https://github.com/fdnd-agency/footguard/issues/276)
+- Add the fixes to the pull request.
+- FDND assessment.
+
+
+Blockers:
+
+No blockers.
+
+
+<hr>
+
+
+
+2026-03-09
+Yamen:
+
+Done:
+
+- Tested the website and documented everything found on the profile page.
+- Reviewed and gave feedback on Razan's pull request.
+- Received feedback on my own pull request.
+
+Today:
+
+- Working on the feedback I received on my [pull request](https://github.com/fdnd-agency/footguard/pull/275).
+- Continue working on the tests for the profile page.
+- Start working on the group page components.
+
+
+Blockers:
+
+No blockers.
+
+
