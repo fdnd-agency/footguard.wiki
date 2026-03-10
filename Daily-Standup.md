@@ -469,7 +469,7 @@
 
 - Sprint planning
 - Addressed the PR feedback and merged the pull request for issue #260.
-- Worked on issue #252.
+- Worked on [issue #252](https://github.com/fdnd-agency/footguard/issues/252).
 
 
 
@@ -591,14 +591,14 @@
 
 **Done:**
 
-- Worked on issue #253.
+- Worked on [issue #253](https://github.com/fdnd-agency/footguard/issues/253).
 - Reviewed the second pull request for issue #268.
 
 
 
 **Today:** 
 
-- Continue working on issue #253.
+- Continue working on [issue #253](https://github.com/fdnd-agency/footguard/issues/253).
 
 
 **Blockers:**
