@@ -663,14 +663,12 @@ No blockers.
 
 - Did a code review for issue #274.
 - Processed PR feedback for issue #253 and merged it.
-- Worked on issue #254 and created a PR for it.
-- Merged the PR for issue #254.
 
 
 **Today:** 
 
-- Start working on a new issue.
-- Work on my personal assignment logbook.
+- Working on issue #254.
+- Create a PR for #254.
 
 **Blockers:**
 - Waiting for my supervisor to send me the resend account so I can finish issue #252.
