@@ -661,8 +661,8 @@ No blockers.
 
 **Done:**
 
-- Did a code review for issue #274.
-- Processed PR feedback for issue #253 and merged it.
+- Did a code review for [issue #274](https://github.com/fdnd-agency/footguard/issues/274).
+- Processed PR feedback for [issue #253](https://github.com/fdnd-agency/footguard/issues/253) and merged it.
 
 
 **Today:** 
@@ -671,6 +671,6 @@ No blockers.
 - Create a PR for [issue #254](https://github.com/fdnd-agency/footguard/issues/254).
 
 **Blockers:**
-- Waiting for my supervisor to send me the resend account so I can finish issue #252.
+- Waiting for my supervisor to send me the resend account so I can finish [issue #252](https://github.com/fdnd-agency/footguard/issues/252).
 
 <hr>
