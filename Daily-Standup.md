@@ -667,8 +667,8 @@ No blockers.
 
 **Today:** 
 
-- Working on issue [issue](https://github.com/fdnd-agency/footguard/issues/254).
-- Create a PR for [issue](https://github.com/fdnd-agency/footguard/issues/254).
+- Working on [issue #254](https://github.com/fdnd-agency/footguard/issues/254).
+- Create a PR for [issue #254](https://github.com/fdnd-agency/footguard/issues/254).
 
 **Blockers:**
 - Waiting for my supervisor to send me the resend account so I can finish issue #252.
