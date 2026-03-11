@@ -674,3 +674,25 @@ No blockers.
 - Waiting for my supervisor to send me the resend account so I can finish [issue #252](https://github.com/fdnd-agency/footguard/issues/252).
 
 <hr>
+
+
+# 2026-03-10
+
+**Razan:**
+
+
+**Done:**
+
+- Worked on [issue #254] (https://github.com/fdnd-agency/footguard/issues/254).
+- Addressed the PR feedback, and merged the pull request [issue #254] (https://github.com/fdnd-agency/footguard/issues/254).
+
+
+
+**Today:** 
+
+- Write a new epic and user stories for the dashboard.
+- Work on my own assignment logbook.
+
+
+**Blockers:**
+- Waiting for my supervisor to send me the resend account so I can finish [issue #252](https://github.com/fdnd-agency/footguard/issues/252). 
