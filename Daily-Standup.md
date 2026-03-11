@@ -683,8 +683,8 @@ No blockers.
 
 **Done:**
 
-- Worked on [issue #254] (https://github.com/fdnd-agency/footguard/issues/254).
-- Addressed the PR feedback, and merged the pull request [issue #254] (https://github.com/fdnd-agency/footguard/issues/254).
+- Worked on [issue #254](https://github.com/fdnd-agency/footguard/issues/254).
+- Addressed the PR feedback, and merged the pull request [issue #254](https://github.com/fdnd-agency/footguard/issues/254).
 
 
 
@@ -696,3 +696,27 @@ No blockers.
 
 **Blockers:**
 - Waiting for my supervisor to send me the resend account so I can finish [issue #252](https://github.com/fdnd-agency/footguard/issues/252). 
+
+
+<hr>
+
+
+# 2026-03-11
+
+**Razan:**
+
+
+**Done:**
+
+- Wrote new epic and user stories for the dashboard [Epic #281](https://github.com/fdnd-agency/footguard/issues/281).
+- Worked on my own assignment logbook.
+
+
+**Today:** 
+
+- Try to finish [issue #252](https://github.com/fdnd-agency/footguard/issues/252).  and merge it.
+
+
+**Blockers:**
+- No blockers.
+
