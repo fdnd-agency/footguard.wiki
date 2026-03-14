@@ -720,3 +720,53 @@ No blockers.
 **Blockers:**
 - No blockers.
 
+
+<hr>
+
+
+# 2026-03-12
+
+**Razan:**
+
+
+**Done:**
+
+- Created a PR for [issue #252](https://github.com/fdnd-agency/footguard/issues/252).
+- Merge [issue #252](https://github.com/fdnd-agency/footguard/issues/252).
+- Created a new issue for unit tests [issue #288](https://github.com/fdnd-agency/footguard/issues/288).
+
+**Today:** 
+
+- Do PR reviews for [issue #264](https://github.com/fdnd-agency/footguard/issues/264) and [issue #267](https://github.com/fdnd-agency/footguard/issues/267).
+- Prepare for Sprint Review 2 and create the PowerPoint presentation.
+- Create a PR for [issue #288](https://github.com/fdnd-agency/footguard/issues/288).
+
+
+**Blockers:**
+- No blockers.
+
+
+<hr>
+
+
+# 2026-03-13
+
+**Razan:**
+
+
+**Done:**
+
+- Prepared for the Sprint Review presentation.
+
+
+**Today:** 
+
+- Sprint Review 2.
+- Present the project to the whole team.
+- Review PR requests.
+
+
+**Blockers:**
+- No blockers.
+
+
