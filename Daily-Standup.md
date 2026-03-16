@@ -808,7 +808,7 @@ _ sprint planning for the upcoming sprint.
 **Today:** 
 
 - Fix bug related to the login link.
-- Participate in the retrospective.
+- Retrospective.
 - Attend Sprint Planning.
 - Help new team leads get familiar with the project.
 - Merge the Integration Test PR.
