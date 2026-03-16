@@ -12,11 +12,26 @@ What I expect from my teammates?
 Each person fills out the top half for themselves. When everyone is finished, they pass their paper to the left and start reviewing the sheet that was passed to them. In the lower half, they write what they personally expect from that person, sign it and pass it on.
 When the papers made it around the room, take some time to review and share observations.
 
+
+<hr>
+
+**Yamen**
+
 **What my teammates can expect from me?**
 
+1. I'll deliver my work on time and follow our commit/PR conventions
+2. I'll give honest, respectful feedback during reviews
+3. I'll take ownership of my tasks and not leave things hanging
 
 
 **What I expect from my teammates?**
+
+1. Clear communication when something changes or goes wrong
+2. Timely PR reviews so work doesn't get stuck
+3. Honesty during retros and planning
+4. Respect for each other's time and work style
+5. That we help each other out when someone is stuck
+
 
 
 <hr>
