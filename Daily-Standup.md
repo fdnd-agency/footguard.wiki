@@ -770,3 +770,26 @@ No blockers.
 - No blockers.
 
 
+
+# 2026-03-16
+
+**Yamen:**
+
+
+**Done:**
+
+- bug fix for the link to the group page.
+- making the new pull request for the group page with the new css adding to it.
+
+
+
+**Today:** 
+
+- Retrospective for the latest sprint.
+_ sprint planning for the upcoming sprint.
+- Split the work on the team.
+
+**Blockers:**
+- No blockers.
+
+
