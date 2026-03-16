@@ -80,3 +80,20 @@ Content:This sprint went okay in terms of completed work. However, communication
 
 Star rating: (3/5)
 
+
+<hr>
+
+**Yamen:**
+
+**⭐⭐⭐ Solid sprint, but shipping took longer than expected:**
+
+This sprint i delivered the Group page and Profile page features, and both turned out well. 
+The team stayed aligned and communication was generally good. 
+However, some tasks took longer than planned due to unexpected blockers like the Directus permissions issue.
+Which pushed things closer to the deadline than we'd have liked. 
+Overall a productive sprint with real visible progress, but we could tighten up our estimation and flag blockers earlier next time.
+* **Recommended:** The collaboration between frontend and backend, and the quality of the delivered components.
+* **Not recommended:** Waiting too long before escalating blockers.
+
+<hr>
+
