@@ -97,3 +97,17 @@ Overall a productive sprint with real visible progress, but we could tighten up 
 
 <hr>
 
+
+
+**Previous Action Points Review**
+
+- Prepare better for sprint review → Partially improved
+- Break large issues into smaller tasks → Needs improvement
+- Review issue descriptions → Partially improved
+- Finish work one day before review → Not always achieved
+
+
+**New Action Points**
+
+Prepare sprint review one day earlier.
+Break large issues into smaller tasks.
