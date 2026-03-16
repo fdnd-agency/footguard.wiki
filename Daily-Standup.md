@@ -793,3 +793,26 @@ _ sprint planning for the upcoming sprint.
 - No blockers.
 
 
+<hr>
+
+**Razan:**
+
+
+**Done:**
+
+- Worked on the integration test.
+- Fixed a bug related to the login system email.
+- Sprint Review 2 and presentation to the whole team.
+
+
+**Today:** 
+
+- Fix bug related to the login link.
+- Participate in the retrospective.
+- Attend Sprint Planning.
+- Help new team leads get familiar with the project.
+- Merge the Integration Test PR.
+
+
+**Blockers:**
+- No blockers.
