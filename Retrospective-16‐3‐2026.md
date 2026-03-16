@@ -37,6 +37,26 @@ When the papers made it around the room, take some time to review and share obse
 <hr>
 
 
+
+**Razan**
+
+**What my teammates can expect from me?**
+
+1. I communicate when I am blocked.
+2. I finish my tasks on time or inform the team if something changes.
+3. I write clear issue descriptions.
+3. I participate in meetings and help teammates when needed.
+
+**What I expect from my teammates?**
+
+1. Clear communication.
+2. Well-described issues.
+3. Respect for deadlines.
+4. Feedback and collaboration when needed.
+
+
+
+
 ## 2. Check In - Amazon Review ([#18](https://retromat.org/en/?id=18))
 Review the iteration on Amazon. Don't forget the star rating!
 Source: [Christian Heiß](http://blog.codecentric.de/2012/02/unser-sprint-bei-amazon/)
