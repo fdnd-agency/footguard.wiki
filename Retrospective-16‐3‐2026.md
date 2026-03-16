@@ -70,3 +70,13 @@ Everyone reads out their review. Record the star ratings on a flip chart.
 Can span whole retrospective by also asking what is recommended about the iteration and what not.
 
 
+**2. Amazon Review**
+
+**Razan**
+
+title: Decent sprint but communication can improve
+
+Content:This sprint went okay in terms of completed work. However, communication within the team could be clearer, as sometimes it was not very clear what everyone was doing. On the positive side, the sprint review preparation went well. I prepared the review one day in advance and created a PowerPoint to make the presentation clearer for the client.
+
+Star rating: (3/5)
+
