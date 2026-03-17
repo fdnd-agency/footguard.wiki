@@ -769,6 +769,7 @@ No blockers.
 **Blockers:**
 - No blockers.
 
+<hr>
 
 
 # 2026-03-16
@@ -812,6 +813,33 @@ _ sprint planning for the upcoming sprint.
 - Attend Sprint Planning.
 - Help new team leads get familiar with the project.
 - Merge the Integration Test PR.
+
+
+**Blockers:**
+- No blockers.
+
+
+<hr>
+
+
+# 2026-03-17
+
+
+**Razan:**
+
+
+**Done:**
+
+- Worked on a bug fix.
+- Merged a PR request.
+- Retrospective.
+
+
+**Today:** 
+
+- Write a new issue.
+- Work on end-to-end (E2E) tests.
+- Create a PR for the E2E tests.
 
 
 **Blockers:**
