@@ -844,3 +844,28 @@ _ sprint planning for the upcoming sprint.
 
 **Blockers:**
 - No blockers.
+
+<hr>
+
+**Yamen:**
+
+
+**Done:**
+
+- Sprint retrospective.
+- Introduce a new team member to the project.
+- made the ERD data model for group page.
+
+
+**Today:** 
+
+- Finsh working on the ERD and opened issue for the data model, requesting feedback from the team.
+- Wrote and opened the sprint review issue documenting what we covered in the sprint review.
+- Fixed [issue #271](https://github.com/fdnd-agency/footguard/issues/271) from the lastsprint review
+- Addressed feedback on my [pull request](https://github.com/fdnd-agency/footguard/pull/299) and implemented the fixes.
+
+**Blockers:**
+**Blockers:**
+- Sprint planning has not yet been made. 
+- Need to split issues and run poker planning for them.
+
