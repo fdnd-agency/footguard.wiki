@@ -865,7 +865,6 @@ _ sprint planning for the upcoming sprint.
 - Addressed feedback on my [pull request](https://github.com/fdnd-agency/footguard/pull/299) and implemented the fixes.
 
 **Blockers:**
-**Blockers:**
 - Sprint planning has not yet been made. 
 - Need to split issues and run poker planning for them.
 
