@@ -868,3 +868,31 @@ _ sprint planning for the upcoming sprint.
 - Sprint planning has not yet been made. 
 - Need to split issues and run poker planning for them.
 
+
+<hr>
+
+
+# 2026-03-18
+
+
+**Razan:**
+
+
+**Done:**
+
+- Worked on end-to-end (E2E) test #288.
+- Created two new issues.
+
+
+**Today:** 
+
+- Merge E2E tests PR (#288).
+- Write a new issue (#311).
+- Start working on [issue #311](https://github.com/fdnd-agency/footguard/issues/311)
+- Create a planning with the team.
+
+
+**Blockers:**
+- No blockers.
+
+<hr>
