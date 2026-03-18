@@ -890,7 +890,7 @@ _ sprint planning for the upcoming sprint.
 - Write a new issue (#311).
 - Start working on [issue #311](https://github.com/fdnd-agency/footguard/issues/311)
 - Create a planning with the team.
-
+- Scrum Poker
 
 **Blockers:**
 - No blockers.
