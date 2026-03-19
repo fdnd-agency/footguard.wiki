@@ -73,3 +73,30 @@
 - No blockers.
 
 <hr>
+
+<hr>
+
+
+# 2026-03-19
+
+
+**Razan:**
+
+
+**Done:**
+
+- Scrum Poker with the team.
+- Created a new [issue #311](https://github.com/fdnd-agency/footguard/issues/311)
+- Gave feedback on an issue.
+
+
+**Today:** 
+
+- Continue working on [issue #311](https://github.com/fdnd-agency/footguard/issues/311) and finish it.
+- Review pull requests (PRs).
+- Work on my own school assignment.
+
+**Blockers:**
+- No blockers.
+
+<hr>
