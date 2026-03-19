@@ -93,7 +93,7 @@
 **Today:** 
 
 - Continue working on [issue #311](https://github.com/fdnd-agency/footguard/issues/311) and finish it.
-- Review pull requests (PRs).
+- Review pull requests (PR).
 - Work on my own school assignment.
 
 **Blockers:**
