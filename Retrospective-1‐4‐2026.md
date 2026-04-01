@@ -50,3 +50,25 @@ Where is a cliff to be safe from? (What makes the team worry)
 
 
 **Razan**
+
+1. Where is a treasure to be found? (New things worth trying)
+- Working with animations in Svelte for the first time — I found this really interesting and enjoyable
+- Exploring how to combine design and animation to create a more visually appealing experience
+- Learning how to build something that not only works, but also looks polished and interactive
+
+2. Where is a cliff to be safe from? (What makes the team worry)
+- Not everyone in the team has the same goals or level of motivation
+- This can sometimes slow down progress or create differences in expectations
+- Risk of misalignment if we don’t stay clear on priorities
+
+3. Keep course for ... (What existing processes go well?)
+- Good teamwork — we collaborate well and support each other
+- Fast progress — we were able to complete a lot of work within 3 days
+- Open communication — everyone feels comfortable sharing their ideas and opinions
+- Positive working atmosphere within the team
+
+4. Change course for... (What existing processes go badly)
+- Making sure everyone is aligned on the same goals from the start
+- Improving consistency in how we approach tasks as a team
+- Ensuring equal contribution and focus from all team members
+
