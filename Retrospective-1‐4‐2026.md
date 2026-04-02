@@ -35,7 +35,7 @@ Ask the crew the following questions:
 - Working with the project board and branches
 
 4. Change course for... (What existing processes go badly)
--  not fellowing the styleguide.css that we made
+-  Not fellowing the styleguide.css that we made
 -  Not all team members were present and actively contributing during the sprint
 -  Extra issues and some of them not having enough context.
 
