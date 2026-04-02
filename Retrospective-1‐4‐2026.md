@@ -21,7 +21,7 @@ Ask the crew the following questions:
 - Learning scroll-based video animation and how it works in practice
 - Growing personally by working with people from different mindsets and goals
 
-Where is a cliff to be safe from? (What makes the team worry)
+2. Where is a cliff to be safe from? (What makes the team worry)
 - Not everyone on the team is as focused as the rest
 - Not everyone in the team shares the same goal 
 - We might not be able to finish everything on time
@@ -36,7 +36,7 @@ Where is a cliff to be safe from? (What makes the team worry)
 
 4. Change course for... (What existing processes go badly)
 -  not fellowing the styleguide.css that we made
--  merge branches conflicts.
+-  Not all team members were present and actively contributing during the sprint
 -  Extra issues and some of them not having enough context.
 
 
