@@ -100,3 +100,58 @@
 - No blockers.
 
 <hr>
+
+
+
+# 2026-04-01
+
+
+**Razan:**
+
+
+**Done:**
+
+- Worked on several bug fixes.
+- Sprint review.
+- Worked on issue's #305 and #315.
+
+
+**Today:** 
+
+- Continue working on issue #315 and merge it.
+- Retrospective.
+- PR #321 Reviewed.
+- Presentation about Hackathon project.
+
+**Blockers:**
+- No blockers.
+
+<hr>
+
+
+# 2026-04-02
+
+
+**Razan:**
+
+
+**Done:**
+
+- Retrospective.
+- Worked on issue #306.
+- Processed feedback for issue #315 and merged it.
+- Presentation about Hackathon project.
+
+
+**Today:** 
+
+- Merge issue #306.
+- Review pull request #323.
+- Work on my own school assignment.
+
+**Blockers:**
+- No blockers.
+
+<hr>
+
+
