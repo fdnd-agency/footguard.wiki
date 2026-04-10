@@ -19,3 +19,10 @@ What action will I take next sprint? — A personal commitment or improvement yo
 
 <hr>
 
+
+**Razan**
+
+<img width="426" height="545" alt="Screenshot 2026-04-10 at 14 07 34" src="https://github.com/user-attachments/assets/97129228-c29b-41dc-9160-a2f081f9bc49" />
+<img width="282" height="549" alt="Screenshot 2026-04-10 at 14 09 07" src="https://github.com/user-attachments/assets/c3871b29-c00a-4d86-b483-df527d6a5dd5" />
+ 
+
