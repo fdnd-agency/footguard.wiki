@@ -15,7 +15,7 @@ What action will I take next sprint? — A personal commitment or improvement yo
 
 [link to Miro retromat.](https://miro.com/welcomeonboard/UWpkSUY4L2h4ZjNLblVrN2RVQUh0ampoQkttaUlZRWRKb2JDeGNxcHZwZWorejAwTmRZMHJicldaSi8vcEV4dHVaMHoxMUJRYk9FbjI3Ym1ZTFlOMnoxekhKUUpwdWg5TDBaeTYrZXZHaFlJT3BUQ1JYa2E3ZVpVSS9DQjVPZUJhWWluRVAxeXRuUUgwWDl3Mk1qRGVRPT0hdjE=?share_link_id=361156650393)
 
-<img width="1235" height="522" alt="Screenshot 2026-04-10 at 13 25 03" src="https://github.com/user-attachments/assets/4d7f55d9-f849-4a61-8cde-60f21e490950" />
+<img width="1235" height="522" alt="Screenshot 2026-04-10 at 14 45 32" src="https://github.com/user-attachments/assets/f1ddee12-f52e-43a6-aff4-8e34f6702fb0" />
 
 <hr>
 
