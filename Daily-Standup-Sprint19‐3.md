@@ -155,3 +155,23 @@
 <hr>
 
 
+# 2026-04-16
+
+**Razan:**
+
+
+**Done:**
+
+- Worked on the database: replaced mock data with real users and the actual group.
+- Processed feedback on pull request #333 and merged it.
+
+
+**Today:** 
+
+- Write a new issue for the group page.
+- Start working on issue #343 (invite feature for the group page).
+
+**Blockers:**
+- No blockers.
+
+<hr>
