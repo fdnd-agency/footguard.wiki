@@ -175,3 +175,24 @@
 - No blockers.
 
 <hr>
+
+
+# 2026-04-17
+
+**Razan:**
+
+
+**Done:**
+
+- Worked on issue #343.
+
+
+**Today:** 
+
+- Continue working on issue #343.
+- Help the new team member CMD with setting up the project.
+
+**Blockers:**
+- No blockers.
+
+<hr>
