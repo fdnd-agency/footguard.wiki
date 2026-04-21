@@ -196,3 +196,48 @@
 - No blockers.
 
 <hr>
+
+
+# 2026-04-20
+
+**Razan:**
+
+
+**Done:**
+
+- Worked on issue #343.
+
+
+**Today:** 
+
+- Continue working on issue #343.
+- Create and merge a PR.
+- Review other PRs.
+
+**Blockers:**
+- No blockers.
+
+<hr>
+
+
+# 2026-04-21
+
+**Razan:**
+
+
+**Done:**
+
+- Worked on feedback for issue #343 and merged it.
+- Reviewed PRs.
+- Wrote a new issue for testing.
+
+**Today:** 
+
+- Work on issue #349 (testing).
+- Write a template issue for backend testing.
+
+**Blockers:**
+- No blockers.
+
+<hr>
+
