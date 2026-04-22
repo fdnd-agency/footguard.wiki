@@ -241,3 +241,25 @@
 
 <hr>
 
+# 2026-04-22
+
+**Razan:**
+
+
+**Done:**
+
+- Worked on issue #349.
+- Reviewed PRs.
+
+**Today:** 
+
+- Create a template in github for backend testing.
+- Create and merge a PR for issue #349.
+- Review other PRs.
+
+**Blockers:**
+- No blockers.
+
+<hr>
+
+
