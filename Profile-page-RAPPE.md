@@ -57,7 +57,7 @@ The data loads correctly from the Directus API. When the server is offline, the 
 <hr>
 
 ## User test
-User test scenario:
+[In this issue](https://github.com/fdnd-agency/footguard/issues/331), I made the user test.
 
 
 
