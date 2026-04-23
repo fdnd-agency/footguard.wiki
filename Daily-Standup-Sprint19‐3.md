@@ -263,3 +263,28 @@
 <hr>
 
 
+# 2026-04-23
+
+**Razan:**
+
+
+**Done:**
+
+- I merged my issue #349
+- Reviewed PRs.
+- Moved the backend testing template on GitHub.
+- Created a new bug issue #353.
+
+**Today:** 
+
+- I will merge issue #353. 
+- Review other PRs.
+- prepare for the sprint review.
+
+**Blockers:**
+- No blockers.
+
+<hr>
+
+
+
