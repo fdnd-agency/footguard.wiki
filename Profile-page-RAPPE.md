@@ -88,6 +88,5 @@ but I will check if it is working on old devices and old browther.
 
 <img width="403" height="529" alt="Screenshot 2026-04-23 at 18 24 18" src="https://github.com/user-attachments/assets/f99d765c-f91b-4ecd-a0b4-8b7992f3a5d5" />
 <img width="1221" height="833" alt="Screenshot 2026-04-23 at 18 29 16" src="https://github.com/user-attachments/assets/cbf16f61-cdf9-4596-9da3-49e6680af577" />
-<img width="783" height="833" alt="Screenshot 2026-04-23 at 18 29 32" src="https://github.com/user-attachments/assets/db1ba19d-358b-46d1-b40a-6f4d279d747f" />
-<img width="580" height="726" alt="Screenshot 2026-04-23 at 18 29 56" src="https://github.com/user-attachments/assets/6239a633-21c1-4594-b716-d408ca1b5c68" />
+
 
