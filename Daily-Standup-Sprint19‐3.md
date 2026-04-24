@@ -288,3 +288,28 @@
 
 
 
+# 2026-04-24
+
+**Razan:**
+
+
+**Done:**
+
+- Merged issue #349.
+- Reviewed several PRs.
+- Researched solutions for the group page card.
+
+**Today:** 
+
+- Sprint review.
+- Review a PR.
+- Retrospective with the team.
+
+**Blockers:**
+- No blockers.
+
+<hr>
+
+
+
+
