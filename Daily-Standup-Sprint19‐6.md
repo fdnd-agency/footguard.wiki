@@ -34,5 +34,27 @@ None
 
 <hr>
 
+# 2026-05-20
+
+**Yamen:**
+
+**Done:**
+
+Fixed the data model issue
+Addressed feedback from Dorien
+Reviewed and gave feedback on Razan's issue
+Added BEM naming convention documentation to CONTRIBUTING in the other project
+
+**Today:**
+start working on the create new group popup
+Work on the client sprint review issue
+Fix the bug in the create group button
+
+**Blockers:**
+None
+
+<hr>
+
+
 
 
