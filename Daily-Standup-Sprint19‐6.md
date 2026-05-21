@@ -57,4 +57,28 @@ None
 
 
 
+# 2026-05-21
+
+**Yamen:**
+
+**Done:**
+
+Fixed the bug on the create group button
+Gave feedback on Razan's pull request
+Make two new issues for the pop 
+
+
+**Today:**
+Continue working on the group page popup
+Open a pull request for the popup
+Finish writing the sprint review issue and address everything discussed with the client.
+
+**Blockers:**
+None
+
+<hr>
+
+
+
+
 
