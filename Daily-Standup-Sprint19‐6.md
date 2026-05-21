@@ -19,12 +19,12 @@ None
 
 **Yamen:**
 
-**Done:**
+**Done:**<br>
 
 Merged the button pull request.
 Received feedback on the pull request and I work on the feedback.
 
-**Today:**
+**Today:**<br>
 Giving feedback on Razean's pull request.
 Reviewing and commenting on the Mees issue.
 Waiting to receive feedback from Dorien on my new pull request.
@@ -38,17 +38,17 @@ None
 
 **Yamen:**
 
-**Done:**
+**Done:**<br>
 
-Fixed the data model issue
-Addressed feedback from Dorien
-Reviewed and gave feedback on Razan's issue
-Added BEM naming convention documentation to CONTRIBUTING in the other project
+Fixed the data model issue.<br>
+Addressed feedback from Dorien.<br>
+Reviewed and gave feedback on Razan's issue.<br>
+Added BEM naming convention documentation to CONTRIBUTING in the other project.
 
-**Today:**
-start working on the create new group popup
-Work on the client sprint review issue
-Fix the bug in the create group button
+**Today:**<br>
+start working on the create new group popup.<br>
+Work on the client sprint review issue.<br>
+Fix the bug in the create group button.
 
 **Blockers:**
 None
@@ -61,16 +61,16 @@ None
 
 **Yamen:**
 
-**Done:**
+**Done:**<br>
 
-Fixed the bug on the create group button
-Gave feedback on Razan's pull request
-Make two new issues for the pop 
+Fixed the bug on the create group button.<br>
+Gave feedback on Razan's pull request.<br>
+Make two new issues for the pop.
 
 
-**Today:**
-Continue working on the group page popup
-Open a pull request for the popup
+**Today:**<br>
+Continue working on the group page popup.<br>
+Open a pull request for the popup.<br>
 Finish writing the sprint review issue and address everything discussed with the client.
 
 **Blockers:**
