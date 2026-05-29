@@ -20,7 +20,7 @@ today:
 
 
 **Today:**<br>
-- Participate in sprint planning with the team.
+- Discuss sprint planning with the team.
 - Write a new issue.
 - Start working on the new issue.
 
