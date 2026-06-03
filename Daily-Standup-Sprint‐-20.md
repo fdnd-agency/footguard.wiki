@@ -74,3 +74,44 @@ I start working on the add user to the group creat pop up.
 - No blockers.
 
 <hr>
+
+
+
+# 2026-06-02
+
+**Yamen:**
+
+**Done:**<br>
+
+- merge my pull request with a new featuer for the pop-up create group
+- Work on the delete function for the group card
+
+
+**Today:**<br>
+- make a new issue for the delete function
+- make a new pull request for the delete function 
+- add more tests for the group page.
+
+**Blockers:**
+- No blockers.
+
+<hr>
+
+# 2026-06-03
+
+**Yamen:**
+
+**Done:**<br>
+
+- I made a new pull request for the delete function 
+- I work on the standup document.
+
+
+
+**Today:**<br>
+- will write the use test with the question and scenario for each test.
+- send the test to client so i can getting feedback of real users.
+**Blockers:**
+- No blockers.
+
+<hr>
