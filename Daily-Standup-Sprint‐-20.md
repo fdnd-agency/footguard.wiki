@@ -1,11 +1,36 @@
-2026-05-26
-Yamen:
+# 2026-05-26
+**Yamen:**
 
-Done:
-I write what that client give us as feedback so i can take with it with the team in the next m eeting
+**Done:**<br>
+I write what that client give us as feedback so i can take with it with the team in the next meeting
 
-today:
+**today:**<br>
 
+1. I will give feedback on Razan pull request.
+2. I will work on testing the group page.
+
+**Blockers:**
+- No blockers.
+
+<hr>
+
+# 2026-05-27
+**Yamen:**
+
+**Done:**<br>
+I documented the RAPPE test results for the group page in the wiki.
+I start working on the add user to the group creat pop up.
+
+
+**today:**<br>
+
+1. I will give feedback on mees issue desing
+2. I will work on testing the group page.
+
+**Blockers:**
+- No blockers.
+
+<hr>
 
 
 # 2026-05-29
