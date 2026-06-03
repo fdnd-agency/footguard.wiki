@@ -28,6 +28,26 @@
 
 https://github.com/user-attachments/assets/f9d739f3-9e39-4b14-b805-8ea35855e044
 
+<hr>
+
+### Screen reader:
+
+<hr>
+
+### User test
+
+
+<hr>
+
+### progressive enhancement:
+
+
+<hr>
+
+### responcive test.
+
+
+
 
 
 
