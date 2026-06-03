@@ -24,13 +24,34 @@ I start working on the add user to the group creat pop up.
 
 **today:**<br>
 
-1. I will give feedback on mees issue desing
-2. I will work on testing the group page.
+1. I will give feedback on mees issue desing.
+2. I will work on the group page pop-up.
+3. write the important point for the sprint planning for this sprint in Figma.
 
 **Blockers:**
 - No blockers.
 
 <hr>
+
+
+# 2026-05-28
+**Yamen:**
+
+**Done:**<br>
+I documented the RAPPE test results for the group page in the wiki.
+I start working on the add user to the group creat pop up.
+
+
+**today:**<br>
+
+1. I will give feedback on mees issue desing.
+2. I will work on the group page pop-up.
+
+**Blockers:**
+- No blockers.
+
+<hr>
+
 
 
 # 2026-05-29
