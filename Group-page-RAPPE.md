@@ -40,6 +40,12 @@ https://github.com/user-attachments/assets/f9d739f3-9e39-4b14-b805-8ea35855e044
 <hr>
 
 ### progressive enhancement:
+Fierfox test:
+
+the switch side button showing on the back off the card.
+
+<img width="406" height="466" alt="Image" src="https://github.com/user-attachments/assets/49089f55-5111-4f75-aa0b-df4033051081" />
+
 
 
 <hr>
