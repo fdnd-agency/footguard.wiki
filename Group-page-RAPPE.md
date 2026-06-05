@@ -23,16 +23,15 @@
 
 <hr>
 
-### tab test:
+### tab test, Screen reader:
 
 
 https://github.com/user-attachments/assets/f9d739f3-9e39-4b14-b805-8ea35855e044
 
 <hr>
 
-### Screen reader:
 
-<hr>
+
 
 ### User test
 
