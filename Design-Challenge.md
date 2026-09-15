@@ -15,19 +15,17 @@ De missie van de International Working Group on the Diabetic Foot (IWGDF) is het
 **Het nieuwe logo**  
 <img width="200" height="58" alt="IWGDF2025_logo-hr" src="https://github.com/user-attachments/assets/5dd5bc42-fa0c-4f60-b337-22db314e0cf4" />
 
-### Content
-Work in progress
+### Directus API endpoints
+* [Articles](https://fdnd-agency.directus.app/items/footguard_articles)
+* [Checklists](https://fdnd-agency.directus.app/items/footguard_checklists)
+* [Users](https://fdnd-agency.directus.app/items/footguard_users)
+* [Magic Links](https://fdnd-agency.directus.app/items/footguard_magic_links)
+* [Workgroups](https://fdnd-agency.directus.app/items/footguard_workgroups)
+* [Group members](https://fdnd-agency.directus.app/items/footguard_group_members)
 
-## Studentenwerk
 
-**Sprint 14: Lose Your Head**  
 
-* Süleyman
-* Kim
-* Ravi
 
-[repository](https://github.com/fdnd-agency/footguard)   
-[live site](...) 
 
  
 
