@@ -8,6 +8,8 @@ De missie van de International Working Group on the Diabetic Foot (IWGDF) is het
 **Design challenge: ontwerp en bouw een web applicatie die het IWGDF helpt bij het opstellen van de evidence-based richtlijnen ter preventie en behandeling van diabetische voetziekte.**
 
 ## Resources
+[Project board](https://github.com/orgs/fdnd-agency/projects/84)
+[Prototype](https://footguard.dev.fdnd.nl/)
 
 ### Design
 [Website IWGDF](https://iwgdfguidelines.org/) 
